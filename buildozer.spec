@@ -1,15 +1,15 @@
 [app]
 
-title = Секретная лаборатория
-package.name = secretlab
-package.domain = org.student
+title = koka
+package.name = kokakoka
+package.domain = org.bicya
 
 source.dir = .
-source.include_exts = py,png,jpg,jpeg,kv,atlas,json
+source.include_exts = py,png,jpg,jpeg,kv,atlas,json,db,sqlite
 
-version = 0.1
+version = 0.0.1
 
-requirements = python3,kivy
+requirements = python3,kivy,sqlite3
 
 orientation = portrait
 fullscreen = 0
